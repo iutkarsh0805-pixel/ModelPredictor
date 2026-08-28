@@ -1,0 +1,25 @@
+{
+  "career_id": "backend_developer",
+  "career_name": "Backend Developer",
+  "version": 1,
+  "skills": [
+    {"id": "programming_basics", "name": "Programming Basics", "category": "foundations", "importance": 1.0, "prerequisites": []},
+    {"id": "python_backend", "name": "Python", "category": "foundations", "importance": 0.9, "prerequisites": [{"skill": "programming_basics", "type": "required"}]},
+    {"id": "git", "name": "Git", "category": "foundations", "importance": 0.8, "prerequisites": []},
+    {"id": "data_structures", "name": "Data Structures & Algorithms", "category": "foundations", "importance": 0.9, "prerequisites": [{"skill": "programming_basics", "type": "required"}]},
+    {"id": "sql_backend", "name": "SQL & Databases", "category": "data", "importance": 1.0, "prerequisites": [{"skill": "programming_basics", "type": "recommended"}]},
+    {"id": "nosql", "name": "NoSQL Databases", "category": "data", "importance": 0.7, "prerequisites": [{"skill": "sql_backend", "type": "recommended"}]},
+    {"id": "rest_api_design", "name": "REST API Design", "category": "backend", "importance": 1.0, "prerequisites": [{"skill": "python_backend", "type": "required"}, {"skill": "sql_backend", "type": "recommended"}]},
+    {"id": "frameworks", "name": "Backend Frameworks (Django/FastAPI)", "category": "backend", "importance": 0.9, "prerequisites": [{"skill": "python_backend", "type": "required"}, {"skill": "rest_api_design", "type": "recommended"}]},
+    {"id": "authentication_backend", "name": "Authentication & Authorization", "category": "backend", "importance": 0.9, "prerequisites": [{"skill": "rest_api_design", "type": "required"}, {"skill": "sql_backend", "type": "required"}]},
+    {"id": "caching", "name": "Caching (Redis)", "category": "backend", "importance": 0.7, "prerequisites": [{"skill": "rest_api_design", "type": "required"}]},
+    {"id": "message_queues", "name": "Message Queues", "category": "backend", "importance": 0.7, "prerequisites": [{"skill": "rest_api_design", "type": "required"}, {"skill": "caching", "type": "recommended"}]},
+    {"id": "testing_backend", "name": "Testing & TDD", "category": "quality", "importance": 0.8, "prerequisites": [{"skill": "frameworks", "type": "recommended"}, {"skill": "python_backend", "type": "required"}]},
+    {"id": "system_design", "name": "System Design", "category": "advanced", "importance": 0.9, "prerequisites": [{"skill": "rest_api_design", "type": "required"}, {"skill": "sql_backend", "type": "required"}, {"skill": "caching", "type": "recommended"}]},
+    {"id": "docker_backend", "name": "Docker & Containers", "category": "devops", "importance": 0.8, "prerequisites": [{"skill": "git", "type": "required"}, {"skill": "frameworks", "type": "recommended"}]},
+    {"id": "ci_cd", "name": "CI/CD Pipelines", "category": "devops", "importance": 0.7, "prerequisites": [{"skill": "git", "type": "required"}, {"skill": "docker_backend", "type": "recommended"}]},
+    {"id": "cloud_backend", "name": "Cloud Platforms (AWS/GCP)", "category": "devops", "importance": 0.8, "prerequisites": [{"skill": "docker_backend", "type": "required"}, {"skill": "system_design", "type": "recommended"}]},
+    {"id": "monitoring_backend", "name": "Monitoring & Observability", "category": "devops", "importance": 0.7, "prerequisites": [{"skill": "cloud_backend", "type": "recommended"}, {"skill": "docker_backend", "type": "required"}]},
+    {"id": "security", "name": "Security Best Practices", "category": "advanced", "importance": 0.8, "prerequisites": [{"skill": "authentication_backend", "type": "required"}, {"skill": "rest_api_design", "type": "required"}]}
+  ]
+}

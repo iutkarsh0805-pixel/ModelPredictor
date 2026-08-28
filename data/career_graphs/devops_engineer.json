@@ -1,0 +1,20 @@
+{
+  "career_id": "devops_engineer",
+  "career_name": "DevOps Engineer",
+  "version": 1,
+  "skills": [
+    {"id": "linux", "name": "Linux & Command Line", "category": "foundations", "importance": 1.0, "prerequisites": []},
+    {"id": "networking", "name": "Networking Fundamentals", "category": "foundations", "importance": 0.9, "prerequisites": []},
+    {"id": "git_devops", "name": "Git & Version Control", "category": "foundations", "importance": 0.9, "prerequisites": []},
+    {"id": "scripting", "name": "Scripting (Bash/Python)", "category": "foundations", "importance": 0.9, "prerequisites": [{"skill": "linux", "type": "required"}]},
+    {"id": "docker_devops", "name": "Docker", "category": "containers", "importance": 1.0, "prerequisites": [{"skill": "linux", "type": "required"}, {"skill": "scripting", "type": "recommended"}]},
+    {"id": "kubernetes", "name": "Kubernetes", "category": "containers", "importance": 0.9, "prerequisites": [{"skill": "docker_devops", "type": "required"}, {"skill": "networking", "type": "required"}]},
+    {"id": "ci_cd_devops", "name": "CI/CD Pipelines", "category": "automation", "importance": 1.0, "prerequisites": [{"skill": "git_devops", "type": "required"}, {"skill": "scripting", "type": "required"}]},
+    {"id": "infrastructure_as_code", "name": "Infrastructure as Code (Terraform)", "category": "automation", "importance": 0.9, "prerequisites": [{"skill": "scripting", "type": "required"}, {"skill": "cloud_devops", "type": "recommended"}]},
+    {"id": "cloud_devops", "name": "Cloud Platforms (AWS/GCP/Azure)", "category": "cloud", "importance": 1.0, "prerequisites": [{"skill": "networking", "type": "required"}, {"skill": "linux", "type": "required"}]},
+    {"id": "monitoring_devops", "name": "Monitoring & Alerting", "category": "observability", "importance": 0.9, "prerequisites": [{"skill": "cloud_devops", "type": "recommended"}, {"skill": "docker_devops", "type": "required"}]},
+    {"id": "logging", "name": "Logging & Tracing", "category": "observability", "importance": 0.8, "prerequisites": [{"skill": "monitoring_devops", "type": "required"}]},
+    {"id": "security_devops", "name": "DevSecOps & Security", "category": "advanced", "importance": 0.8, "prerequisites": [{"skill": "ci_cd_devops", "type": "required"}, {"skill": "cloud_devops", "type": "required"}]},
+    {"id": "site_reliability", "name": "Site Reliability Engineering", "category": "advanced", "importance": 0.8, "prerequisites": [{"skill": "kubernetes", "type": "required"}, {"skill": "monitoring_devops", "type": "required"}, {"skill": "infrastructure_as_code", "type": "required"}]}
+  ]
+}

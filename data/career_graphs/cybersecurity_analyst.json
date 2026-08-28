@@ -1,0 +1,21 @@
+{
+  "career_id": "cybersecurity_analyst",
+  "career_name": "Cybersecurity Analyst",
+  "version": 1,
+  "skills": [
+    {"id": "networking_security", "name": "Networking Fundamentals", "category": "foundations", "importance": 1.0, "prerequisites": []},
+    {"id": "linux_security", "name": "Linux & Command Line", "category": "foundations", "importance": 1.0, "prerequisites": []},
+    {"id": "programming_security", "name": "Python / Scripting", "category": "foundations", "importance": 0.8, "prerequisites": []},
+    {"id": "security_fundamentals", "name": "Security Fundamentals (CIA Triad)", "category": "security", "importance": 1.0, "prerequisites": [{"skill": "networking_security", "type": "required"}]},
+    {"id": "cryptography", "name": "Cryptography", "category": "security", "importance": 0.9, "prerequisites": [{"skill": "security_fundamentals", "type": "required"}]},
+    {"id": "web_security", "name": "Web Application Security (OWASP)", "category": "security", "importance": 0.9, "prerequisites": [{"skill": "security_fundamentals", "type": "required"}, {"skill": "networking_security", "type": "required"}]},
+    {"id": "network_security", "name": "Network Security & Firewalls", "category": "security", "importance": 0.9, "prerequisites": [{"skill": "networking_security", "type": "required"}, {"skill": "security_fundamentals", "type": "required"}]},
+    {"id": "siem", "name": "SIEM & Log Analysis", "category": "operations", "importance": 0.9, "prerequisites": [{"skill": "network_security", "type": "required"}, {"skill": "linux_security", "type": "required"}]},
+    {"id": "incident_response", "name": "Incident Response", "category": "operations", "importance": 0.9, "prerequisites": [{"skill": "siem", "type": "required"}, {"skill": "security_fundamentals", "type": "required"}]},
+    {"id": "vulnerability_assessment", "name": "Vulnerability Assessment", "category": "offensive", "importance": 0.9, "prerequisites": [{"skill": "web_security", "type": "required"}, {"skill": "network_security", "type": "required"}]},
+    {"id": "penetration_testing", "name": "Penetration Testing", "category": "offensive", "importance": 0.8, "prerequisites": [{"skill": "vulnerability_assessment", "type": "required"}, {"skill": "programming_security", "type": "required"}]},
+    {"id": "threat_intelligence", "name": "Threat Intelligence", "category": "advanced", "importance": 0.8, "prerequisites": [{"skill": "incident_response", "type": "required"}, {"skill": "siem", "type": "required"}]},
+    {"id": "cloud_security", "name": "Cloud Security", "category": "advanced", "importance": 0.8, "prerequisites": [{"skill": "network_security", "type": "required"}, {"skill": "security_fundamentals", "type": "required"}]},
+    {"id": "compliance", "name": "Compliance & Governance (ISO/NIST)", "category": "advanced", "importance": 0.7, "prerequisites": [{"skill": "security_fundamentals", "type": "required"}, {"skill": "incident_response", "type": "recommended"}]}
+  ]
+}

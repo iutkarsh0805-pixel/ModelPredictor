@@ -1,0 +1,381 @@
+{
+  "career_id": "machine_learning_engineer",
+  "career_name": "Machine Learning Engineer",
+  "version": 2,
+  "skills": [
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "foundations",
+      "importance": 1.0,
+      "prerequisites": []
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "foundations",
+      "importance": 0.7,
+      "prerequisites": []
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "category": "foundations",
+      "importance": 0.7,
+      "prerequisites": []
+    },
+    {
+      "id": "linear_algebra",
+      "name": "Linear Algebra",
+      "category": "mathematics",
+      "importance": 0.8,
+      "prerequisites": []
+    },
+    {
+      "id": "calculus",
+      "name": "Calculus",
+      "category": "mathematics",
+      "importance": 0.7,
+      "prerequisites": []
+    },
+    {
+      "id": "probability",
+      "name": "Probability",
+      "category": "mathematics",
+      "importance": 0.8,
+      "prerequisites": []
+    },
+    {
+      "id": "statistics",
+      "name": "Statistics",
+      "category": "mathematics",
+      "importance": 0.9,
+      "prerequisites": [
+        {
+          "skill": "probability",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "numpy",
+      "name": "NumPy",
+      "category": "data",
+      "importance": 0.8,
+      "prerequisites": [
+        {
+          "skill": "python",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "pandas",
+      "name": "Pandas",
+      "category": "data",
+      "importance": 0.8,
+      "prerequisites": [
+        {
+          "skill": "python",
+          "type": "required"
+        },
+        {
+          "skill": "numpy",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "data_analysis",
+      "name": "Data Analysis",
+      "category": "data",
+      "importance": 0.8,
+      "prerequisites": [
+        {
+          "skill": "python",
+          "type": "required"
+        },
+        {
+          "skill": "numpy",
+          "type": "required"
+        },
+        {
+          "skill": "pandas",
+          "type": "required"
+        },
+        {
+          "skill": "statistics",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "machine_learning",
+      "name": "Machine Learning",
+      "category": "machine_learning",
+      "importance": 1.0,
+      "prerequisites": [
+        {
+          "skill": "python",
+          "type": "required"
+        },
+        {
+          "skill": "numpy",
+          "type": "required"
+        },
+        {
+          "skill": "statistics",
+          "type": "required"
+        },
+        {
+          "skill": "linear_algebra",
+          "type": "required"
+        },
+        {
+          "skill": "data_analysis",
+          "type": "required"
+        },
+        {
+          "skill": "calculus",
+          "type": "recommended"
+        },
+        {
+          "skill": "sql",
+          "type": "recommended"
+        },
+        {
+          "skill": "git",
+          "type": "recommended"
+        }
+      ]
+    },
+    {
+      "id": "supervised_learning",
+      "name": "Supervised Learning",
+      "category": "machine_learning",
+      "importance": 1.0,
+      "prerequisites": [
+        {
+          "skill": "machine_learning",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "unsupervised_learning",
+      "name": "Unsupervised Learning",
+      "category": "machine_learning",
+      "importance": 0.8,
+      "prerequisites": [
+        {
+          "skill": "machine_learning",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "feature_engineering",
+      "name": "Feature Engineering",
+      "category": "machine_learning",
+      "importance": 0.9,
+      "prerequisites": [
+        {
+          "skill": "machine_learning",
+          "type": "required"
+        },
+        {
+          "skill": "data_analysis",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "model_evaluation",
+      "name": "Model Evaluation",
+      "category": "machine_learning",
+      "importance": 0.9,
+      "prerequisites": [
+        {
+          "skill": "statistics",
+          "type": "required"
+        },
+        {
+          "skill": "machine_learning",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "neural_networks",
+      "name": "Neural Networks",
+      "category": "deep_learning",
+      "importance": 0.9,
+      "prerequisites": [
+        {
+          "skill": "machine_learning",
+          "type": "required"
+        },
+        {
+          "skill": "linear_algebra",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "deep_learning",
+      "name": "Deep Learning",
+      "category": "deep_learning",
+      "importance": 1.0,
+      "prerequisites": [
+        {
+          "skill": "neural_networks",
+          "type": "required"
+        },
+        {
+          "skill": "machine_learning",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch",
+      "category": "deep_learning",
+      "importance": 0.8,
+      "prerequisites": [
+        {
+          "skill": "python",
+          "type": "required"
+        },
+        {
+          "skill": "neural_networks",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "nlp",
+      "name": "Natural Language Processing",
+      "category": "specialization",
+      "importance": 0.8,
+      "prerequisites": [
+        {
+          "skill": "machine_learning",
+          "type": "required"
+        },
+        {
+          "skill": "deep_learning",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "computer_vision",
+      "name": "Computer Vision",
+      "category": "specialization",
+      "importance": 0.7,
+      "prerequisites": [
+        {
+          "skill": "machine_learning",
+          "type": "required"
+        },
+        {
+          "skill": "deep_learning",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "apis",
+      "name": "Model APIs",
+      "category": "production",
+      "importance": 0.7,
+      "prerequisites": [
+        {
+          "skill": "python",
+          "type": "required"
+        },
+        {
+          "skill": "machine_learning",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "model_deployment",
+      "name": "Model Deployment",
+      "category": "production",
+      "importance": 0.9,
+      "prerequisites": [
+        {
+          "skill": "machine_learning",
+          "type": "required"
+        },
+        {
+          "skill": "apis",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "category": "production",
+      "importance": 0.8,
+      "prerequisites": [
+        {
+          "skill": "apis",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "mlops",
+      "name": "MLOps",
+      "category": "production",
+      "importance": 0.9,
+      "prerequisites": [
+        {
+          "skill": "model_deployment",
+          "type": "required"
+        },
+        {
+          "skill": "docker",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud Platforms",
+      "category": "production",
+      "importance": 0.7,
+      "prerequisites": [
+        {
+          "skill": "docker",
+          "type": "required"
+        },
+        {
+          "skill": "model_deployment",
+          "type": "required"
+        }
+      ]
+    },
+    {
+      "id": "monitoring",
+      "name": "Model Monitoring",
+      "category": "production",
+      "importance": 0.7,
+      "prerequisites": [
+        {
+          "skill": "model_deployment",
+          "type": "required"
+        },
+        {
+          "skill": "mlops",
+          "type": "required"
+        }
+      ]
+    }
+  ]
+}

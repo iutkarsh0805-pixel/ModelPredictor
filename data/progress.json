@@ -1,0 +1,90 @@
+{
+  "probability": {
+    "hours_spent": 5.0,
+    "status": "in_progress"
+  },
+  "statistics": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "data_analysis": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "linear_algebra": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "machine_learning": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "sql": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "calculus": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "neural_networks": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "deep_learning": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "apis": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "model_deployment": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "docker": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "mlops": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "supervised_learning": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "model_evaluation": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "feature_engineering": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "pytorch": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "nlp": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "unsupervised_learning": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "cloud": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "monitoring": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  },
+  "computer_vision": {
+    "hours_spent": 0.0,
+    "status": "not_started"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "career_id": "ui_ux_designer",
+  "career_name": "UI/UX Designer",
+  "version": 1,
+  "skills": [
+    {"id": "design_principles", "name": "Design Principles", "category": "foundations", "importance": 1.0, "prerequisites": []},
+    {"id": "typography", "name": "Typography & Color Theory", "category": "foundations", "importance": 0.9, "prerequisites": [{"skill": "design_principles", "type": "recommended"}]},
+    {"id": "ux_research", "name": "UX Research Methods", "category": "ux", "importance": 1.0, "prerequisites": [{"skill": "design_principles", "type": "required"}]},
+    {"id": "information_architecture", "name": "Information Architecture", "category": "ux", "importance": 0.9, "prerequisites": [{"skill": "ux_research", "type": "required"}]},
+    {"id": "wireframing", "name": "Wireframing", "category": "ux", "importance": 0.9, "prerequisites": [{"skill": "information_architecture", "type": "required"}, {"skill": "design_principles", "type": "required"}]},
+    {"id": "figma", "name": "Figma", "category": "tools", "importance": 1.0, "prerequisites": [{"skill": "design_principles", "type": "required"}]},
+    {"id": "prototyping", "name": "Prototyping & Interaction Design", "category": "ux", "importance": 0.9, "prerequisites": [{"skill": "wireframing", "type": "required"}, {"skill": "figma", "type": "required"}]},
+    {"id": "usability_testing", "name": "Usability Testing", "category": "ux", "importance": 0.9, "prerequisites": [{"skill": "prototyping", "type": "required"}, {"skill": "ux_research", "type": "required"}]},
+    {"id": "design_systems", "name": "Design Systems", "category": "ui", "importance": 0.9, "prerequisites": [{"skill": "figma", "type": "required"}, {"skill": "typography", "type": "required"}]},
+    {"id": "responsive_ui", "name": "Responsive & Adaptive Design", "category": "ui", "importance": 0.8, "prerequisites": [{"skill": "wireframing", "type": "required"}, {"skill": "design_systems", "type": "recommended"}]},
+    {"id": "accessibility", "name": "Accessibility (WCAG)", "category": "advanced", "importance": 0.8, "prerequisites": [{"skill": "design_systems", "type": "required"}, {"skill": "ux_research", "type": "recommended"}]},
+    {"id": "motion_design", "name": "Motion Design & Micro-interactions", "category": "advanced", "importance": 0.7, "prerequisites": [{"skill": "prototyping", "type": "required"}, {"skill": "figma", "type": "required"}]},
+    {"id": "handoff", "name": "Developer Handoff", "category": "advanced", "importance": 0.8, "prerequisites": [{"skill": "design_systems", "type": "required"}, {"skill": "figma", "type": "required"}]},
+    {"id": "portfolio", "name": "Portfolio & Case Studies", "category": "career", "importance": 0.9, "prerequisites": [{"skill": "usability_testing", "type": "required"}, {"skill": "prototyping", "type": "required"}]}
+  ]
+}

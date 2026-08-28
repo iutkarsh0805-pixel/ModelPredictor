@@ -1,0 +1,27 @@
+{
+  "career_id": "web_developer",
+  "career_name": "Web Developer",
+  "version": 1,
+  "skills": [
+    {"id": "html", "name": "HTML", "category": "foundations", "importance": 1.0, "prerequisites": []},
+    {"id": "css", "name": "CSS", "category": "foundations", "importance": 1.0, "prerequisites": [{"skill": "html", "type": "required"}]},
+    {"id": "javascript", "name": "JavaScript", "category": "foundations", "importance": 1.0, "prerequisites": [{"skill": "html", "type": "required"}]},
+    {"id": "git", "name": "Git", "category": "foundations", "importance": 0.8, "prerequisites": []},
+    {"id": "responsive_design", "name": "Responsive Design", "category": "frontend", "importance": 0.8, "prerequisites": [{"skill": "html", "type": "required"}, {"skill": "css", "type": "required"}]},
+    {"id": "css_frameworks", "name": "CSS Frameworks", "category": "frontend", "importance": 0.7, "prerequisites": [{"skill": "css", "type": "required"}, {"skill": "responsive_design", "type": "recommended"}]},
+    {"id": "javascript_dom", "name": "JavaScript DOM", "category": "frontend", "importance": 0.9, "prerequisites": [{"skill": "javascript", "type": "required"}, {"skill": "html", "type": "required"}]},
+    {"id": "javascript_es6", "name": "JavaScript ES6+", "category": "frontend", "importance": 0.9, "prerequisites": [{"skill": "javascript", "type": "required"}]},
+    {"id": "react", "name": "React", "category": "frontend", "importance": 0.9, "prerequisites": [{"skill": "javascript_es6", "type": "required"}, {"skill": "javascript_dom", "type": "required"}]},
+    {"id": "typescript", "name": "TypeScript", "category": "frontend", "importance": 0.8, "prerequisites": [{"skill": "javascript_es6", "type": "required"}]},
+    {"id": "nodejs", "name": "Node.js", "category": "backend", "importance": 0.9, "prerequisites": [{"skill": "javascript_es6", "type": "required"}]},
+    {"id": "rest_apis", "name": "REST APIs", "category": "backend", "importance": 0.9, "prerequisites": [{"skill": "nodejs", "type": "recommended"}, {"skill": "javascript_es6", "type": "required"}]},
+    {"id": "databases", "name": "Databases & SQL", "category": "backend", "importance": 0.8, "prerequisites": []},
+    {"id": "expressjs", "name": "Express.js", "category": "backend", "importance": 0.8, "prerequisites": [{"skill": "nodejs", "type": "required"}]},
+    {"id": "authentication", "name": "Authentication & Security", "category": "backend", "importance": 0.8, "prerequisites": [{"skill": "rest_apis", "type": "required"}, {"skill": "databases", "type": "recommended"}]},
+    {"id": "web_performance", "name": "Web Performance", "category": "advanced", "importance": 0.7, "prerequisites": [{"skill": "react", "type": "recommended"}, {"skill": "javascript_es6", "type": "required"}]},
+    {"id": "testing", "name": "Testing", "category": "advanced", "importance": 0.7, "prerequisites": [{"skill": "javascript_es6", "type": "required"}, {"skill": "react", "type": "recommended"}]},
+    {"id": "deployment", "name": "Deployment & CI/CD", "category": "advanced", "importance": 0.8, "prerequisites": [{"skill": "git", "type": "required"}, {"skill": "nodejs", "type": "recommended"}]},
+    {"id": "docker_web", "name": "Docker", "category": "advanced", "importance": 0.7, "prerequisites": [{"skill": "deployment", "type": "recommended"}]},
+    {"id": "nextjs", "name": "Next.js", "category": "advanced", "importance": 0.8, "prerequisites": [{"skill": "react", "type": "required"}, {"skill": "nodejs", "type": "recommended"}]}
+  ]
+}

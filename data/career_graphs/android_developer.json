@@ -1,0 +1,22 @@
+{
+  "career_id": "android_developer",
+  "career_name": "Android Developer",
+  "version": 1,
+  "skills": [
+    {"id": "java_kotlin_basics", "name": "Programming Basics (Java/Kotlin)", "category": "foundations", "importance": 1.0, "prerequisites": []},
+    {"id": "kotlin", "name": "Kotlin", "category": "foundations", "importance": 1.0, "prerequisites": [{"skill": "java_kotlin_basics", "type": "required"}]},
+    {"id": "git_android", "name": "Git", "category": "foundations", "importance": 0.8, "prerequisites": []},
+    {"id": "oop", "name": "Object-Oriented Programming", "category": "foundations", "importance": 0.9, "prerequisites": [{"skill": "java_kotlin_basics", "type": "required"}]},
+    {"id": "android_basics", "name": "Android Studio & SDK", "category": "android", "importance": 1.0, "prerequisites": [{"skill": "kotlin", "type": "required"}]},
+    {"id": "xml_layouts", "name": "XML Layouts & Views", "category": "android", "importance": 0.9, "prerequisites": [{"skill": "android_basics", "type": "required"}]},
+    {"id": "jetpack_compose", "name": "Jetpack Compose", "category": "android", "importance": 0.9, "prerequisites": [{"skill": "kotlin", "type": "required"}, {"skill": "android_basics", "type": "required"}]},
+    {"id": "android_architecture", "name": "Android Architecture (MVVM)", "category": "android", "importance": 0.9, "prerequisites": [{"skill": "android_basics", "type": "required"}, {"skill": "oop", "type": "required"}]},
+    {"id": "navigation", "name": "Navigation Component", "category": "android", "importance": 0.8, "prerequisites": [{"skill": "android_architecture", "type": "required"}]},
+    {"id": "retrofit", "name": "Networking (Retrofit)", "category": "data", "importance": 0.8, "prerequisites": [{"skill": "android_basics", "type": "required"}, {"skill": "kotlin", "type": "required"}]},
+    {"id": "room_db", "name": "Local Storage (Room DB)", "category": "data", "importance": 0.8, "prerequisites": [{"skill": "android_architecture", "type": "required"}]},
+    {"id": "coroutines", "name": "Kotlin Coroutines", "category": "advanced", "importance": 0.9, "prerequisites": [{"skill": "kotlin", "type": "required"}, {"skill": "android_architecture", "type": "recommended"}]},
+    {"id": "dependency_injection", "name": "Dependency Injection (Hilt)", "category": "advanced", "importance": 0.8, "prerequisites": [{"skill": "android_architecture", "type": "required"}, {"skill": "oop", "type": "required"}]},
+    {"id": "testing_android", "name": "Testing (Unit & UI)", "category": "advanced", "importance": 0.7, "prerequisites": [{"skill": "android_architecture", "type": "required"}, {"skill": "kotlin", "type": "required"}]},
+    {"id": "play_store", "name": "Play Store & Publishing", "category": "deployment", "importance": 0.7, "prerequisites": [{"skill": "android_basics", "type": "required"}]}
+  ]
+}

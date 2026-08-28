@@ -1,0 +1,27 @@
+{
+  "career_id": "data_scientist",
+  "career_name": "Data Scientist",
+  "version": 1,
+  "skills": [
+    {"id": "python", "name": "Python", "category": "foundations", "importance": 1.0, "prerequisites": []},
+    {"id": "sql", "name": "SQL", "category": "foundations", "importance": 0.9, "prerequisites": []},
+    {"id": "git", "name": "Git", "category": "foundations", "importance": 0.7, "prerequisites": []},
+    {"id": "statistics", "name": "Statistics", "category": "mathematics", "importance": 1.0, "prerequisites": []},
+    {"id": "probability", "name": "Probability", "category": "mathematics", "importance": 0.9, "prerequisites": []},
+    {"id": "linear_algebra", "name": "Linear Algebra", "category": "mathematics", "importance": 0.8, "prerequisites": []},
+    {"id": "numpy", "name": "NumPy", "category": "data", "importance": 0.8, "prerequisites": [{"skill": "python", "type": "required"}]},
+    {"id": "pandas", "name": "Pandas", "category": "data", "importance": 0.9, "prerequisites": [{"skill": "python", "type": "required"}, {"skill": "numpy", "type": "required"}]},
+    {"id": "data_cleaning", "name": "Data Cleaning", "category": "data", "importance": 0.9, "prerequisites": [{"skill": "pandas", "type": "required"}, {"skill": "sql", "type": "recommended"}]},
+    {"id": "data_visualization", "name": "Data Visualization", "category": "data", "importance": 0.9, "prerequisites": [{"skill": "pandas", "type": "required"}, {"skill": "statistics", "type": "recommended"}]},
+    {"id": "exploratory_analysis", "name": "Exploratory Data Analysis", "category": "data", "importance": 0.9, "prerequisites": [{"skill": "data_cleaning", "type": "required"}, {"skill": "data_visualization", "type": "required"}, {"skill": "statistics", "type": "required"}]},
+    {"id": "machine_learning", "name": "Machine Learning", "category": "modeling", "importance": 1.0, "prerequisites": [{"skill": "python", "type": "required"}, {"skill": "numpy", "type": "required"}, {"skill": "statistics", "type": "required"}, {"skill": "linear_algebra", "type": "recommended"}]},
+    {"id": "feature_engineering", "name": "Feature Engineering", "category": "modeling", "importance": 0.9, "prerequisites": [{"skill": "machine_learning", "type": "required"}, {"skill": "exploratory_analysis", "type": "required"}]},
+    {"id": "model_evaluation", "name": "Model Evaluation", "category": "modeling", "importance": 0.9, "prerequisites": [{"skill": "machine_learning", "type": "required"}, {"skill": "statistics", "type": "required"}]},
+    {"id": "deep_learning", "name": "Deep Learning", "category": "modeling", "importance": 0.8, "prerequisites": [{"skill": "machine_learning", "type": "required"}, {"skill": "linear_algebra", "type": "required"}]},
+    {"id": "nlp", "name": "Natural Language Processing", "category": "specialization", "importance": 0.7, "prerequisites": [{"skill": "machine_learning", "type": "required"}, {"skill": "deep_learning", "type": "recommended"}]},
+    {"id": "time_series", "name": "Time Series Analysis", "category": "specialization", "importance": 0.7, "prerequisites": [{"skill": "statistics", "type": "required"}, {"skill": "machine_learning", "type": "required"}]},
+    {"id": "cloud_data", "name": "Cloud & Big Data", "category": "engineering", "importance": 0.7, "prerequisites": [{"skill": "sql", "type": "required"}, {"skill": "python", "type": "required"}]},
+    {"id": "storytelling", "name": "Data Storytelling", "category": "communication", "importance": 0.8, "prerequisites": [{"skill": "data_visualization", "type": "required"}, {"skill": "exploratory_analysis", "type": "recommended"}]},
+    {"id": "experiment_design", "name": "Experiment Design & A/B Testing", "category": "communication", "importance": 0.8, "prerequisites": [{"skill": "statistics", "type": "required"}, {"skill": "probability", "type": "required"}]}
+  ]
+}
