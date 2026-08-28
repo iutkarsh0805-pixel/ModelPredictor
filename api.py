@@ -123,8 +123,6 @@ def ensure_semantic_retriever():
 @app.on_event("startup")
 def startup_event():
 
-    global retriever
-
     print("=" * 60)
     print("STARTING SEQUENTIA API")
     print("=" * 60)
@@ -137,7 +135,7 @@ def startup_event():
         print("WARNING: GEMINI_API_KEY is not set.")
 
     # --------------------------------------------------------
-    # Load semantic retriever
+    # Ensure semantic retriever files exist
     # --------------------------------------------------------
 
     try:
@@ -146,24 +144,16 @@ def startup_event():
 
         ensure_semantic_retriever()
 
-        print("Loading semantic retriever...")
-
-        retriever = SemanticResourceRetriever.load(
-            RETRIEVER_PATH
-        )
-
-        print("Semantic retriever loaded successfully.")
+        print("Semantic retriever files ready.")
 
     except Exception as e:
 
-        print("WARNING: Could not load semantic retriever.")
+        print("WARNING: Could not prepare semantic retriever.")
         print(str(e))
 
-    retriever = None
     print("=" * 60)
     print("SEQUENTIA API READY")
     print("=" * 60)
-
 
 # ============================================================
 # ROOT
