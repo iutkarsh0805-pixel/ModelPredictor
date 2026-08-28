@@ -225,7 +225,8 @@ class SemanticResourceRetriever:
         )
 
         retriever.train_embeddings = np.load(
-            embeddings_path
+            embeddings_path,
+            mmap_mode="r",
         )
 
         retriever.train_reviews = pd.Series(
