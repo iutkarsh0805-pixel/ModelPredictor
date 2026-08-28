@@ -4,7 +4,7 @@ from pydantic import BaseModel, Field
 from typing import Optional, List
 import os
 import traceback
-
+from huggingface_hub import snapshot_download
 from src.career_graph import CareerGraph
 from src.learner_profile import LearnerProfile
 from src.skill_ranker import SkillRanker
@@ -47,6 +47,7 @@ app.add_middleware(
 
 CAREER_GRAPH_DIR = "data/career_graphs"
 RETRIEVER_PATH = "models/semantic_retriever"
+HF_REPO_ID = "008Utkarsh00805/sequentia-semantic-retriever"
 
 SUPPORTED_CAREERS = {
     "android_developer",
@@ -95,7 +96,26 @@ class LearningPlanRequest(BaseModel):
 
 retriever = None
 
+def ensure_semantic_retriever():
+    """
+    Ensure the semantic retriever model exists locally.
+    If it does not exist, download it from Hugging Face.
+    """
 
+    if os.path.exists(RETRIEVER_PATH):
+        print("Semantic retriever already exists locally.")
+        return
+
+    print("Semantic retriever not found locally.")
+    print("Downloading from Hugging Face...")
+
+    snapshot_download(
+        repo_id=HF_REPO_ID,
+        repo_type="model",
+        local_dir=RETRIEVER_PATH,
+    )
+
+    print("Semantic retriever downloaded successfully.")
 # ============================================================
 # STARTUP
 # ============================================================
@@ -122,6 +142,10 @@ def startup_event():
 
     try:
 
+        print("Checking semantic retriever...")
+
+        ensure_semantic_retriever()
+
         print("Loading semantic retriever...")
 
         retriever = SemanticResourceRetriever.load(
@@ -135,8 +159,7 @@ def startup_event():
         print("WARNING: Could not load semantic retriever.")
         print(str(e))
 
-        retriever = None
-
+    retriever = None
     print("=" * 60)
     print("SEQUENTIA API READY")
     print("=" * 60)
